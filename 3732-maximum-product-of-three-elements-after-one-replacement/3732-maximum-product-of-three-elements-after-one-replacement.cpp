@@ -11,7 +11,6 @@ public:
                 maxel2=abs(nums[i]);
             }
         }
-        long long ans=1LL*maxel1*maxel2*1e5;
-        return ans;
+        return 1LL*maxel1*maxel2*1e5;
     }
 };
