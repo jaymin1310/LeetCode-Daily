@@ -1,18 +1,11 @@
 class Solution {
 public:
     bool isPrefixString(string s, vector<string>& words) {
-        int i = 0, k = 0;
-        while (i < s.length() && k < words.size()) {
-            if (s.substr(i, words[k].length()) != words[k]) {
-                return false;
-            }
-
-            i += words[k].length();
-            k++;
+        string temp;
+        for(int i=0;i<words.size();i++){
+            temp+=words[i];
+            if(temp==s)return true;
         }
-        if (i < s.length())
-            return false;
-
-        return true;
+        return false;
     }
 };
