@@ -1,84 +1,79 @@
 class Solution {
 public:
-    long long sumMax(vector<int>& a) {
-        int n = a.size();
-
-        vector<int> left(n), right(n);
+//nse
+ vector<int> nextSE(vector<int>& arr) {
         stack<int> st;
-
-        // Previous strictly greater
-        for (int i = 0; i < n; i++) {
-            while (!st.empty() && a[st.top()] <= a[i])
-                st.pop();
-
-            left[i] = st.empty() ? -1 : st.top();
-            st.push(i);
-        }
-
-        while (!st.empty())
-            st.pop();
-
-        // Next greater or equal
+        int n = arr.size();
+        vector<int> res(n, n);
         for (int i = n - 1; i >= 0; i--) {
-            while (!st.empty() && a[st.top()] < a[i])
+            while (!st.empty() && arr[st.top()] >= arr[i]) {
                 st.pop();
-
-            right[i] = st.empty() ? n : st.top();
+            }
+            if (!st.empty()) res[i] = st.top();
             st.push(i);
         }
-
-        long long ans = 0;
-
-        for (int i = 0; i < n; i++) {
-            long long L = i - left[i];
-            long long R = right[i] - i;
-
-            ans += 1LL * a[i] * L * R;
-        }
-
-        return ans;
+        return res;
     }
-
-    long long sumMin(vector<int>& a) {
-        int n = a.size();
-
-        vector<int> left(n), right(n);
+//psee
+    vector<int> previousSE(vector<int>& arr) {
         stack<int> st;
-
-        // Previous strictly smaller
+        int n = arr.size();
+        vector<int> res(n, -1);
         for (int i = 0; i < n; i++) {
-            while (!st.empty() && a[st.top()] >= a[i])
+            while (!st.empty() && arr[st.top()] > arr[i]) {
                 st.pop();
-
-            left[i] = st.empty() ? -1 : st.top();
+            }
+            if (!st.empty()) res[i] = st.top();
             st.push(i);
         }
-
-        while (!st.empty())
-            st.pop();
-
-        // Next smaller or equal
-        for (int i = n - 1; i >= 0; i--) {
-            while (!st.empty() && a[st.top()] > a[i])
-                st.pop();
-
-            right[i] = st.empty() ? n : st.top();
-            st.push(i);
-        }
-
-        long long ans = 0;
-
-        for (int i = 0; i < n; i++) {
-            long long L = i - left[i];
-            long long R = right[i] - i;
-
-            ans += 1LL * a[i] * L * R;
-        }
-
-        return ans;
+        return res;
     }
+    //nge
+    vector<int> nextGE(vector<int>& arr) {
+        stack<int> st;
+        int n = arr.size();
+        vector<int> res(n, n);
+        for (int i = n - 1; i >= 0; i--) {
+            while (!st.empty() && arr[st.top()] <= arr[i]) {
+                st.pop();
+            }
+            if (!st.empty()) res[i] = st.top();
+            st.push(i);
+        }
+        return res;
+    }
+    //pgee
+    vector<int> previousGE(vector<int>& arr) {
+        stack<int> st;
+        int n = arr.size();
+        vector<int> res(n, -1);
+        for (int i = 0; i < n; i++) {
+            while (!st.empty() && arr[st.top()] < arr[i]) {
+                st.pop();
+            }
+            if (!st.empty()) res[i] = st.top();
+            st.push(i);
+        }
+        return res;
+    }
+    long long subArrayRanges(vector<int>& arr) {
+        int n = arr.size();
+        long long minTot = 0;
+        long long maxTot=0;
+        vector<int> pse = previousSE(arr);
+        vector<int> nse = nextSE(arr);
+        vector<int> nge = nextGE(arr);
+        vector<int> pge = previousGE(arr);
+        long long ans=0;
+        for (int i = 0; i < n; i++) {
+            long long minLeft = i - pse[i];
+            long long minRight = nse[i] - i;
+            long long maxLeft = i - pge[i];
+            long long maxRight = nge[i] - i;
+            minTot += (1LL * minLeft * minRight)* arr[i];
+            maxTot +=(1LL * maxLeft * maxRight)* arr[i];
+        }
 
-    long long subArrayRanges(vector<int>& nums) {
-        return sumMax(nums) - sumMin(nums);
+        return maxTot-minTot;
     }
 };
