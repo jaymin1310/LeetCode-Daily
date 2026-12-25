@@ -302,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0486-predict-the-winner) |
 | [0507-perfect-number](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0788-rotated-digits](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0788-rotated-digits) |
 | [0836-rectangle-overlap](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0836-rectangle-overlap) |
@@ -851,6 +852,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0222-count-complete-tree-nodes](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0222-count-complete-tree-nodes) |
 | [0231-power-of-two](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0231-power-of-two) |
 | [0287-find-the-duplicate-number](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0672-bulb-switcher-ii) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0868-binary-gap](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0868-binary-gap) |
 | [1009-complement-of-base-10-integer](https://github.com/jaymin1310/LeetCode-Daily/tree/master/1009-complement-of-base-10-integer) |
@@ -887,6 +889,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0543-diameter-of-binary-tree](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0543-diameter-of-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0778-swim-in-rising-water) |
@@ -1109,6 +1112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0542-01-matrix](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0542-01-matrix) |
 | [0662-maximum-width-of-binary-tree](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0662-maximum-width-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0672-bulb-switcher-ii) |
 | [0721-accounts-merge](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0721-accounts-merge) |
 | [0743-network-delay-time](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/jaymin1310/LeetCode-Daily/tree/master/0778-swim-in-rising-water) |
