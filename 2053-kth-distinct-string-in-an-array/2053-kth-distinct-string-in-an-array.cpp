@@ -5,11 +5,10 @@ public:
         for(auto &it:arr){
             mp[it]++;
         }
-        int cnt=0;
         for(auto &it:arr){
             if(mp[it]==1){
-                cnt++;
-                if(cnt==k)return it;
+                k--;
+                if(!k)return it;
                 
             }
         }
