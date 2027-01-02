@@ -1,9 +1,15 @@
 class Solution {
 public:
+    void helper(vector<char>&s,int l,int h){
+        if(l>=h)return ;
+        char temp=s[l];
+                cout<<temp;
+
+        s[l]=s[h];
+        s[h]=temp;
+        helper(s,++l,--h);
+    }
     void reverseString(vector<char>& s) {
-        int n=s.size(),r=n-1;
-        for(int i=0;i<n/2;i++,r--){
-            swap(s[i],s[r]);
-        }
+        helper(s,0,s.size()-1);
     }
 };
