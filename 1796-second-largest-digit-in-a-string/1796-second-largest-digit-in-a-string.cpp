@@ -1,18 +1,18 @@
 class Solution {
 public:
     int secondHighest(string s) {
-        int large = -1, slarge = -1;
-        for (int i = 0; i < s.length(); i++) {
-            if (isdigit(s[i])) {
-                int tempdig = s[i] - '0';
-                if (large < tempdig) {
-                    slarge = large;
-                    large = tempdig;
-                } else if (slarge < tempdig && large != tempdig) {
-                    slarge = tempdig;
+        int first = -1, second = -1;
+        for (char c : s) {
+            if (c >= '0' && c <= '9') {
+                int d = c - '0';
+                if (d > first) {
+                    second = first;
+                    first = d;
+                } else if (d < first && d > second) {
+                    second = d;
                 }
             }
         }
-        return slarge;
+        return second;
     }
 };
